@@ -22,11 +22,6 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Project Property Sheets", "
 		suppress_useless_warnings.props = suppress_useless_warnings.props
 	EndProjectSection
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "geometry", "geometry\geometry.vcxproj", "{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}"
-	ProjectSection(ProjectDependencies) = postProject
-		{5C482C18-BBAE-484D-A211-A25C86370061} = {5C482C18-BBAE-484D-A211-A25C86370061}
-	EndProjectSection
-EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "integrators", "integrators\integrators.vcxproj", "{86AFF67D-38CD-487E-B4C1-B93984A9ED0D}"
 	ProjectSection(ProjectDependencies) = postProject
 		{5C482C18-BBAE-484D-A211-A25C86370061} = {5C482C18-BBAE-484D-A211-A25C86370061}
@@ -231,6 +226,10 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "geometry.2", "geometry\geom
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "physics.1", "physics\physics.1.vcxproj", "{AFB18669-4AD6-4DFB-84F3-3DF93EF0B7F4}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "geometry_tests", "geometry\geometry_tests.vcxproj", "{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "astronomy.1", "astronomy\astronomy.1.vcxproj", "{72D4086B-AF06-4AF2-BBC5-A015EF2C30C7}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
@@ -243,22 +242,6 @@ Global
 		Release|x64_AVX_FMA = Release|x64_AVX_FMA
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Debug|x64.ActiveCfg = Debug|x64
-		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Debug|x64.Build.0 = Debug|x64
-		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Debug|x64_AVX_FMA.ActiveCfg = Debug_AVX_FMA|x64
-		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Debug|x64_AVX_FMA.Build.0 = Debug_AVX_FMA|x64
-		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Release KSP 1.7.3|x64.ActiveCfg = Release|x64
-		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Release KSP 1.7.3|x64.Build.0 = Release|x64
-		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Release KSP 1.7.3|x64_AVX_FMA.ActiveCfg = Release_LLVM_AVX_FMA|x64
-		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Release KSP 1.7.3|x64_AVX_FMA.Build.0 = Release_LLVM_AVX_FMA|x64
-		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Release_LLVM|x64.ActiveCfg = Release_LLVM|x64
-		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Release_LLVM|x64.Build.0 = Release_LLVM|x64
-		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Release_LLVM|x64_AVX_FMA.ActiveCfg = Release_LLVM_AVX_FMA|x64
-		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Release_LLVM|x64_AVX_FMA.Build.0 = Release_LLVM_AVX_FMA|x64
-		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Release|x64.ActiveCfg = Release|x64
-		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Release|x64.Build.0 = Release|x64
-		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Release|x64_AVX_FMA.ActiveCfg = Release_AVX_FMA|x64
-		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Release|x64_AVX_FMA.Build.0 = Release_AVX_FMA|x64
 		{86AFF67D-38CD-487E-B4C1-B93984A9ED0D}.Debug|x64.ActiveCfg = Debug|x64
 		{86AFF67D-38CD-487E-B4C1-B93984A9ED0D}.Debug|x64.Build.0 = Debug|x64
 		{86AFF67D-38CD-487E-B4C1-B93984A9ED0D}.Debug|x64_AVX_FMA.ActiveCfg = Debug_AVX_FMA|x64
@@ -787,6 +770,38 @@ Global
 		{AFB18669-4AD6-4DFB-84F3-3DF93EF0B7F4}.Release|x64.Build.0 = Release|x64
 		{AFB18669-4AD6-4DFB-84F3-3DF93EF0B7F4}.Release|x64_AVX_FMA.ActiveCfg = Release|x64
 		{AFB18669-4AD6-4DFB-84F3-3DF93EF0B7F4}.Release|x64_AVX_FMA.Build.0 = Release|x64
+		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Debug|x64.ActiveCfg = Debug|x64
+		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Debug|x64.Build.0 = Debug|x64
+		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Debug|x64_AVX_FMA.ActiveCfg = Debug|x64
+		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Debug|x64_AVX_FMA.Build.0 = Debug|x64
+		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Release KSP 1.7.3|x64.ActiveCfg = Release|x64
+		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Release KSP 1.7.3|x64.Build.0 = Release|x64
+		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Release KSP 1.7.3|x64_AVX_FMA.ActiveCfg = Release|x64
+		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Release KSP 1.7.3|x64_AVX_FMA.Build.0 = Release|x64
+		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Release_LLVM|x64.ActiveCfg = Release_LLVM|x64
+		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Release_LLVM|x64.Build.0 = Release_LLVM|x64
+		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Release_LLVM|x64_AVX_FMA.ActiveCfg = Release_LLVM|x64
+		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Release_LLVM|x64_AVX_FMA.Build.0 = Release_LLVM|x64
+		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Release|x64.ActiveCfg = Release|x64
+		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Release|x64.Build.0 = Release|x64
+		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Release|x64_AVX_FMA.ActiveCfg = Release|x64
+		{0FD08CDF-228C-48C6-8690-CF0A72CF6C69}.Release|x64_AVX_FMA.Build.0 = Release|x64
+		{72D4086B-AF06-4AF2-BBC5-A015EF2C30C7}.Debug|x64.ActiveCfg = Debug|x64
+		{72D4086B-AF06-4AF2-BBC5-A015EF2C30C7}.Debug|x64.Build.0 = Debug|x64
+		{72D4086B-AF06-4AF2-BBC5-A015EF2C30C7}.Debug|x64_AVX_FMA.ActiveCfg = Debug|x64
+		{72D4086B-AF06-4AF2-BBC5-A015EF2C30C7}.Debug|x64_AVX_FMA.Build.0 = Debug|x64
+		{72D4086B-AF06-4AF2-BBC5-A015EF2C30C7}.Release KSP 1.7.3|x64.ActiveCfg = Release|x64
+		{72D4086B-AF06-4AF2-BBC5-A015EF2C30C7}.Release KSP 1.7.3|x64.Build.0 = Release|x64
+		{72D4086B-AF06-4AF2-BBC5-A015EF2C30C7}.Release KSP 1.7.3|x64_AVX_FMA.ActiveCfg = Release|x64
+		{72D4086B-AF06-4AF2-BBC5-A015EF2C30C7}.Release KSP 1.7.3|x64_AVX_FMA.Build.0 = Release|x64
+		{72D4086B-AF06-4AF2-BBC5-A015EF2C30C7}.Release_LLVM|x64.ActiveCfg = Release_LLVM|x64
+		{72D4086B-AF06-4AF2-BBC5-A015EF2C30C7}.Release_LLVM|x64.Build.0 = Release_LLVM|x64
+		{72D4086B-AF06-4AF2-BBC5-A015EF2C30C7}.Release_LLVM|x64_AVX_FMA.ActiveCfg = Release_LLVM|x64
+		{72D4086B-AF06-4AF2-BBC5-A015EF2C30C7}.Release_LLVM|x64_AVX_FMA.Build.0 = Release_LLVM|x64
+		{72D4086B-AF06-4AF2-BBC5-A015EF2C30C7}.Release|x64.ActiveCfg = Release|x64
+		{72D4086B-AF06-4AF2-BBC5-A015EF2C30C7}.Release|x64.Build.0 = Release|x64
+		{72D4086B-AF06-4AF2-BBC5-A015EF2C30C7}.Release|x64_AVX_FMA.ActiveCfg = Release|x64
+		{72D4086B-AF06-4AF2-BBC5-A015EF2C30C7}.Release|x64_AVX_FMA.Build.0 = Release|x64
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -815,11 +830,6 @@ Global
 		SolutionGuid = {332981CB-A6C7-4BD0-9EE0-8E8C6FB4E01A}
 	EndGlobalSection
 	GlobalSection(SharedMSBuildProjectFiles) = preSolution
-		shared\limited_astronomy.vcxitems*{0fd08cdf-228c-48c6-8690-cf0a72cf6c69}*SharedItemsImports = 4
-		shared\numerics.vcxitems*{0fd08cdf-228c-48c6-8690-cf0a72cf6c69}*SharedItemsImports = 4
-		shared\physics.vcxitems*{0fd08cdf-228c-48c6-8690-cf0a72cf6c69}*SharedItemsImports = 4
-		shared\quantities.vcxitems*{0fd08cdf-228c-48c6-8690-cf0a72cf6c69}*SharedItemsImports = 4
-		shared\testing_utilities.vcxitems*{0fd08cdf-228c-48c6-8690-cf0a72cf6c69}*SharedItemsImports = 4
 		shared\integrators.vcxitems*{11c6bd9d-54d7-485d-afca-d6c37a747982}*SharedItemsImports = 9
 		shared\numerics.vcxitems*{1c6654c0-14e2-4a9e-b0e6-508b84fa8a0e}*SharedItemsImports = 4
 		shared\numerics.vcxitems*{20c9d292-5155-4e8a-9c6c-ffb761ea2c5d}*SharedItemsImports = 4

@@ -7,12 +7,16 @@
   </PropertyGroup>
   <Import Project="$(SolutionDir)principia.props" />
   <ItemGroup>
+    <ClCompile Include="instant.cpp" />
     <ClCompile Include="rp2_point.ixx" />
     <ClInclude Include="rp2_point_body.hpp" />
     <ClCompile Include="perspective.ixx" />
     <ClInclude Include="perspective_body.hpp" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\astronomy\astronomy.1.vcxproj">
+      <Project>{72d4086b-af06-4af2-bbc5-a015ef2c30c7}</Project>
+    </ProjectReference>
     <ProjectReference Include="..\base\base.vcxproj">
       <Project>{b18389a0-bfbc-4561-929d-252399f2a4a4}</Project>
     </ProjectReference>

@@ -19,6 +19,9 @@
     <ProjectReference Include="..\numerics\numerics.1.vcxproj">
       <Project>{d2f8a61c-4bc4-4924-bd1f-25fe41dafe32}</Project>
     </ProjectReference>
+    <ProjectReference Include="..\serialization\serialization.vcxproj">
+      <Project>{5c482c18-bbae-484d-a211-a25c86370061}</Project>
+    </ProjectReference>
     <ProjectReference Include="..\testing_utilities\testing_utilities.1.vcxproj">
       <Project>{02ca6271-57c8-4c94-a452-ab8c88dabf91}</Project>
     </ProjectReference>
