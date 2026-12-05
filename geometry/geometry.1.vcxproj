@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{5792B304-F492-47AF-9729-76D213521D3E}</ProjectGuid>
+    <RootNamespace>geometry</RootNamespace>
+    <ProjectName>geometry.1</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(SolutionDir)principia.props" />
+  <ItemGroup>
+    <ClCompile Include="hilbert.ixx" />
+    <ClCompile Include="direct_sum.ixx" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="hilbert_body.hpp" />
+    <ClInclude Include="direct_sum_body.hpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\base\base.vcxproj">
+      <Project>{b18389a0-bfbc-4561-929d-252399f2a4a4}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\numerics\numerics.1.vcxproj">
+      <Project>{d2f8a61c-4bc4-4924-bd1f-25fe41dafe32}</Project>
+    </ProjectReference>
+  </ItemGroup>
+</Project>
