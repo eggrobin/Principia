@@ -3,7 +3,6 @@
   <PropertyGroup Label="Globals">
     <ProjectGuid>{d735fced-d081-4c4f-b03d-799009f0fc8c}</ProjectGuid>
     <RootNamespace>quantities</RootNamespace>
-    <ProjectName>quantities</ProjectName>
   </PropertyGroup>
   <Import Project="$(SolutionDir)principia.props" />
   <ItemGroup>

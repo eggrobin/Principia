@@ -120,7 +120,7 @@
     <ProjectReference Include="..\quantities\quantities.3.vcxproj">
       <Project>{a5278d1a-d459-4623-8441-7fb5e8873bda}</Project>
     </ProjectReference>
-    <ProjectReference Include="..\quantities\quantities.vcxproj">
+    <ProjectReference Include="..\quantities\quantities.1.vcxproj">
       <Project>{d735fced-d081-4c4f-b03d-799009f0fc8c}</Project>
     </ProjectReference>
     <ProjectReference Include="numerics.1.vcxproj">

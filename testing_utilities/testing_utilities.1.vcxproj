@@ -57,7 +57,7 @@
     <ProjectReference Include="..\physics\physics.1.vcxproj">
       <Project>{afb18669-4ad6-4dfb-84f3-3df93ef0b7f4}</Project>
     </ProjectReference>
-    <ProjectReference Include="..\quantities\quantities.vcxproj">
+    <ProjectReference Include="..\quantities\quantities.1.vcxproj">
       <Project>{d735fced-d081-4c4f-b03d-799009f0fc8c}</Project>
     </ProjectReference>
   </ItemGroup>

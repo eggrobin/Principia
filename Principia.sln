@@ -204,7 +204,7 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "base", "base\base.vcxproj",
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "graphics", "shared\graphics.vcxitems", "{264CDF6D-E01D-4A40-A4E8-5D5F65960A10}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "quantities", "quantities\quantities.vcxproj", "{D735FCED-D081-4C4F-B03D-799009F0FC8C}"
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "quantities", "quantities\quantities.1.vcxproj", "{D735FCED-D081-4C4F-B03D-799009F0FC8C}"
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "quantities_tests", "quantities\quantities_tests.vcxproj", "{273987F9-5E73-43E6-868E-E9D3C137F01A}"
 EndProject
