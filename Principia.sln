@@ -10,6 +10,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Project Property Sheets", "
 		generate_version_translation_unit.props = generate_version_translation_unit.props
 		google_benchmark.props = google_benchmark.props
 		google_gipfeli.props = google_gipfeli.props
+		google_googlemock.props = google_googlemock.props
 		google_googlemock_main.props = google_googlemock_main.props
 		google_googletest.props = google_googletest.props
 		google_protobuf.props = google_protobuf.props
@@ -225,6 +226,10 @@ EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "testing_utilities.1", "testing_utilities\testing_utilities.1.vcxproj", "{02CA6271-57C8-4C94-A452-AB8C88DABF91}"
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "numerics.2", "numerics\numerics.2.vcxproj", "{5CED9BE0-AC35-4C51-BC42-56FB5A0D113A}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "geometry.2", "geometry\geometry.2.vcxproj", "{C8822054-8570-4756-AA1A-33FD33CC81BB}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "physics.1", "physics\physics.1.vcxproj", "{AFB18669-4AD6-4DFB-84F3-3DF93EF0B7F4}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -750,6 +755,38 @@ Global
 		{5CED9BE0-AC35-4C51-BC42-56FB5A0D113A}.Release|x64.Build.0 = Release|x64
 		{5CED9BE0-AC35-4C51-BC42-56FB5A0D113A}.Release|x64_AVX_FMA.ActiveCfg = Release|x64
 		{5CED9BE0-AC35-4C51-BC42-56FB5A0D113A}.Release|x64_AVX_FMA.Build.0 = Release|x64
+		{C8822054-8570-4756-AA1A-33FD33CC81BB}.Debug|x64.ActiveCfg = Debug|x64
+		{C8822054-8570-4756-AA1A-33FD33CC81BB}.Debug|x64.Build.0 = Debug|x64
+		{C8822054-8570-4756-AA1A-33FD33CC81BB}.Debug|x64_AVX_FMA.ActiveCfg = Debug|x64
+		{C8822054-8570-4756-AA1A-33FD33CC81BB}.Debug|x64_AVX_FMA.Build.0 = Debug|x64
+		{C8822054-8570-4756-AA1A-33FD33CC81BB}.Release KSP 1.7.3|x64.ActiveCfg = Release|x64
+		{C8822054-8570-4756-AA1A-33FD33CC81BB}.Release KSP 1.7.3|x64.Build.0 = Release|x64
+		{C8822054-8570-4756-AA1A-33FD33CC81BB}.Release KSP 1.7.3|x64_AVX_FMA.ActiveCfg = Release|x64
+		{C8822054-8570-4756-AA1A-33FD33CC81BB}.Release KSP 1.7.3|x64_AVX_FMA.Build.0 = Release|x64
+		{C8822054-8570-4756-AA1A-33FD33CC81BB}.Release_LLVM|x64.ActiveCfg = Release_LLVM|x64
+		{C8822054-8570-4756-AA1A-33FD33CC81BB}.Release_LLVM|x64.Build.0 = Release_LLVM|x64
+		{C8822054-8570-4756-AA1A-33FD33CC81BB}.Release_LLVM|x64_AVX_FMA.ActiveCfg = Release_LLVM|x64
+		{C8822054-8570-4756-AA1A-33FD33CC81BB}.Release_LLVM|x64_AVX_FMA.Build.0 = Release_LLVM|x64
+		{C8822054-8570-4756-AA1A-33FD33CC81BB}.Release|x64.ActiveCfg = Release|x64
+		{C8822054-8570-4756-AA1A-33FD33CC81BB}.Release|x64.Build.0 = Release|x64
+		{C8822054-8570-4756-AA1A-33FD33CC81BB}.Release|x64_AVX_FMA.ActiveCfg = Release|x64
+		{C8822054-8570-4756-AA1A-33FD33CC81BB}.Release|x64_AVX_FMA.Build.0 = Release|x64
+		{AFB18669-4AD6-4DFB-84F3-3DF93EF0B7F4}.Debug|x64.ActiveCfg = Debug|x64
+		{AFB18669-4AD6-4DFB-84F3-3DF93EF0B7F4}.Debug|x64.Build.0 = Debug|x64
+		{AFB18669-4AD6-4DFB-84F3-3DF93EF0B7F4}.Debug|x64_AVX_FMA.ActiveCfg = Debug|x64
+		{AFB18669-4AD6-4DFB-84F3-3DF93EF0B7F4}.Debug|x64_AVX_FMA.Build.0 = Debug|x64
+		{AFB18669-4AD6-4DFB-84F3-3DF93EF0B7F4}.Release KSP 1.7.3|x64.ActiveCfg = Release|x64
+		{AFB18669-4AD6-4DFB-84F3-3DF93EF0B7F4}.Release KSP 1.7.3|x64.Build.0 = Release|x64
+		{AFB18669-4AD6-4DFB-84F3-3DF93EF0B7F4}.Release KSP 1.7.3|x64_AVX_FMA.ActiveCfg = Release|x64
+		{AFB18669-4AD6-4DFB-84F3-3DF93EF0B7F4}.Release KSP 1.7.3|x64_AVX_FMA.Build.0 = Release|x64
+		{AFB18669-4AD6-4DFB-84F3-3DF93EF0B7F4}.Release_LLVM|x64.ActiveCfg = Release_LLVM|x64
+		{AFB18669-4AD6-4DFB-84F3-3DF93EF0B7F4}.Release_LLVM|x64.Build.0 = Release_LLVM|x64
+		{AFB18669-4AD6-4DFB-84F3-3DF93EF0B7F4}.Release_LLVM|x64_AVX_FMA.ActiveCfg = Release_LLVM|x64
+		{AFB18669-4AD6-4DFB-84F3-3DF93EF0B7F4}.Release_LLVM|x64_AVX_FMA.Build.0 = Release_LLVM|x64
+		{AFB18669-4AD6-4DFB-84F3-3DF93EF0B7F4}.Release|x64.ActiveCfg = Release|x64
+		{AFB18669-4AD6-4DFB-84F3-3DF93EF0B7F4}.Release|x64.Build.0 = Release|x64
+		{AFB18669-4AD6-4DFB-84F3-3DF93EF0B7F4}.Release|x64_AVX_FMA.ActiveCfg = Release|x64
+		{AFB18669-4AD6-4DFB-84F3-3DF93EF0B7F4}.Release|x64_AVX_FMA.Build.0 = Release|x64
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -778,12 +815,6 @@ Global
 		SolutionGuid = {332981CB-A6C7-4BD0-9EE0-8E8C6FB4E01A}
 	EndGlobalSection
 	GlobalSection(SharedMSBuildProjectFiles) = preSolution
-		shared\geometry.vcxitems*{02ca6271-57c8-4c94-a452-ab8c88dabf91}*SharedItemsImports = 4
-		shared\integrators.vcxitems*{02ca6271-57c8-4c94-a452-ab8c88dabf91}*SharedItemsImports = 4
-		shared\limited_astronomy.vcxitems*{02ca6271-57c8-4c94-a452-ab8c88dabf91}*SharedItemsImports = 4
-		shared\numerics.vcxitems*{02ca6271-57c8-4c94-a452-ab8c88dabf91}*SharedItemsImports = 4
-		shared\physics.vcxitems*{02ca6271-57c8-4c94-a452-ab8c88dabf91}*SharedItemsImports = 4
-		shared\quantities.vcxitems*{02ca6271-57c8-4c94-a452-ab8c88dabf91}*SharedItemsImports = 4
 		shared\limited_astronomy.vcxitems*{0fd08cdf-228c-48c6-8690-cf0a72cf6c69}*SharedItemsImports = 4
 		shared\numerics.vcxitems*{0fd08cdf-228c-48c6-8690-cf0a72cf6c69}*SharedItemsImports = 4
 		shared\physics.vcxitems*{0fd08cdf-228c-48c6-8690-cf0a72cf6c69}*SharedItemsImports = 4
