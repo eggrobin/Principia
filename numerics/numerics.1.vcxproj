@@ -35,12 +35,15 @@
     <ClCompile Include="elementary_functions.ixx" />
     <ClCompile Include="cbrt.ixx" />
     <ClCompile Include="fma.ixx" />
+    <ClInclude Include="elementary_functions_body.hpp" />
     <ClInclude Include="fma_body.hpp" />
     <ClCompile Include="log_b.ixx" />
     <ClCompile Include="next.ixx" />
+    <ClInclude Include="log_b_body.hpp" />
     <ClInclude Include="next_body.hpp" />
     <ClCompile Include="scale_b.ixx" />
     <ClCompile Include="sin_cos.ixx" />
+    <ClInclude Include="scale_b_body.hpp" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\base\base.vcxproj">
