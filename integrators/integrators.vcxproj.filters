@@ -9,9 +9,6 @@
       <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
       <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
     </Filter>
-    <Filter Include="Test Files">
-      <UniqueIdentifier>{4b432fe2-1089-42b8-9ed1-a9c1c6991cc5}</UniqueIdentifier>
-    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="embedded_explicit_runge_kutta_nyström_integrator_body.hpp">
@@ -44,9 +41,6 @@
     <ClInclude Include="integrators_body.hpp">
       <Filter>Source Files</Filter>
     </ClInclude>
-    <ClCompile Include="mock_integrators.ixx">
-      <Filter>Header Files</Filter>
-    </ClCompile>
     <ClInclude Include="cohen_hubbard_oesterwinter_body.hpp">
       <Filter>Source Files</Filter>
     </ClInclude>
@@ -104,31 +98,5 @@
     <ClInclude Include="starter.hpp">
       <Filter>Header Files</Filter>
     </ClInclude>
-  </ItemGroup>
-  <ItemGroup>
-    <ClCompile Include="embedded_explicit_runge_kutta_nyström_integrator_test.cpp">
-      <Filter>Test Files</Filter>
-    </ClCompile>
-    <ClCompile Include="symplectic_runge_kutta_nyström_integrator_test.cpp">
-      <Filter>Test Files</Filter>
-    </ClCompile>
-    <ClCompile Include="symmetric_linear_multistep_integrator_test.cpp">
-      <Filter>Test Files</Filter>
-    </ClCompile>
-    <ClCompile Include="embedded_explicit_generalized_runge_kutta_nyström_integrator_test.cpp">
-      <Filter>Test Files</Filter>
-    </ClCompile>
-    <ClCompile Include="embedded_explicit_runge_kutta_integrator_test.cpp">
-      <Filter>Test Files</Filter>
-    </ClCompile>
-    <ClCompile Include="explicit_runge_kutta_integrator_test.cpp">
-      <Filter>Test Files</Filter>
-    </ClCompile>
-    <ClCompile Include="explicit_linear_multistep_integrator_test.cpp">
-      <Filter>Test Files</Filter>
-    </ClCompile>
-    <ClCompile Include="чебышёв_picard_integrator_test.cpp">
-      <Filter>Test Files</Filter>
-    </ClCompile>
   </ItemGroup>
 </Project>
