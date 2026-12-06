@@ -35,11 +35,15 @@
     <ClCompile Include="accurate_tables.mathematica.ixx" />
     <ClCompile Include="angle_reduction.ixx" />
     <ClInclude Include="angle_reduction_body.hpp" />
+    <ClCompile Include="apodization.cpp" />
     <ClCompile Include="approximation.ixx" />
     <ClInclude Include="approximation_body.hpp" />
     <ClCompile Include="cbrt.cpp" />
     <ClCompile Include="concepts.ixx" />
     <ClInclude Include="davenport_q_method_body.hpp" />
+    <ClCompile Include="davenport_q_method.ixx" />
+    <ClCompile Include="elliptic_functions.cpp" />
+    <ClCompile Include="elliptic_integrals.cpp" />
     <ClCompile Include="finite_difference_coefficients.mathematica.ixx" />
     <ClCompile Include="gauss_legendre_weights.mathematica.ixx" />
     <ClCompile Include="hermite2.ixx" />
@@ -98,6 +102,7 @@
     <ClInclude Include="quadrature_body.hpp" />
     <ClCompile Include="root_finders.ixx" />
     <ClInclude Include="root_finders_body.hpp" />
+    <ClCompile Include="sin_cos.cpp" />
     <ClCompile Include="transposed_view.ixx" />
     <ClInclude Include="transposed_view_body.hpp" />
     <ClCompile Include="ulp_distance.ixx" />

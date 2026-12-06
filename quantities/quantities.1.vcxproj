@@ -24,5 +24,8 @@
     <ProjectReference Include="..\base\base.vcxproj">
       <Project>{b18389a0-bfbc-4561-929d-252399f2a4a4}</Project>
     </ProjectReference>
+    <ProjectReference Include="..\serialization\serialization.vcxproj">
+      <Project>{5c482c18-bbae-484d-a211-a25c86370061}</Project>
+    </ProjectReference>
   </ItemGroup>
 </Project>

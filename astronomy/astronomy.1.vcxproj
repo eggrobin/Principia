@@ -8,6 +8,7 @@
   <ItemGroup>
     <ClCompile Include="date_time.ixx" />
     <ClCompile Include="epoch.ixx" />
+    <ClCompile Include="frames.ixx" />
     <ClCompile Include="time_scales.ixx" />
   </ItemGroup>
   <ItemGroup>

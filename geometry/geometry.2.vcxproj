@@ -7,8 +7,10 @@
   </PropertyGroup>
   <Import Project="$(SolutionDir)principia.props" />
   <ItemGroup>
+    <ClCompile Include="differential_geometry.ixx" />
     <ClCompile Include="instant.cpp" />
     <ClCompile Include="rp2_point.ixx" />
+    <ClInclude Include="differential_geometry_body.hpp" />
     <ClInclude Include="rp2_point_body.hpp" />
     <ClCompile Include="perspective.ixx" />
     <ClInclude Include="perspective_body.hpp" />
