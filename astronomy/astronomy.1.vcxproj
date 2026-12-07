@@ -7,9 +7,13 @@
   <Import Project="$(SolutionDir)principia.props" />
   <ItemGroup>
     <ClCompile Include="date_time.ixx" />
+    <ClInclude Include="date_time_body.hpp" />
     <ClCompile Include="epoch.ixx" />
     <ClCompile Include="frames.ixx" />
     <ClCompile Include="time_scales.ixx" />
+    <ClInclude Include="time_scales_body.hpp" />
+    <ClInclude Include="eop_c04.generated.h" />
+    <ClInclude Include="experimental_eop_c02.generated.h" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\base\base.vcxproj">

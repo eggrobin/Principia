@@ -5,19 +5,17 @@ import std;
 import "absl/log/check.h";
 import "absl/log/log.h";
 import "absl/status/status.h";
+import "base/status_utilities.hpp";  // 🧙 For CHECK_OK.
 import "serialization/integrators.pb.h";
 
 import principia.base.file;
-import principia.base.status_utilities;  // 🧙 For CHECK_OK.
 import principia.base.thread_pool;
 import principia.geometry.direct_sum;
 import principia.geometry.frame;
 import principia.geometry.grassmann;
 import principia.geometry.instant;
 import principia.geometry.space;
-import principia.integrators.embedded_explicit_runge_kutta_integrator;
 import principia.integrators.integrators;
-import principia.integrators.explicit_runge_kutta_integrator;
 import principia.integrators.integrators;
 import principia.integrators.methods;
 import principia.integrators.ordinary_differential_equations;

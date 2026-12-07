@@ -44,11 +44,23 @@
     <ClCompile Include="trajectory_view_test.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\astronomy\astronomy.2.vcxproj">
+      <Project>{83d2d2b6-bcc3-45c5-b8e4-52f8c66e5957}</Project>
+    </ProjectReference>
     <ProjectReference Include="..\base\base.vcxproj">
       <Project>{b18389a0-bfbc-4561-929d-252399f2a4a4}</Project>
     </ProjectReference>
+    <ProjectReference Include="..\integrators\integrators.vcxproj">
+      <Project>{68c90b81-6f60-4733-bb13-cb43e5e05af5}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\mathematica\mathematica.vcxproj">
+      <Project>{83a31da7-3f62-464d-9f6b-09cce07a865a}</Project>
+    </ProjectReference>
     <ProjectReference Include="..\numerics\numerics.1.vcxproj">
       <Project>{d2f8a61c-4bc4-4924-bd1f-25fe41dafe32}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\numerics\numerics.2.vcxproj">
+      <Project>{5ced9be0-ac35-4c51-bc42-56fb5a0d113a}</Project>
     </ProjectReference>
     <ProjectReference Include="..\quantities\quantities.2.vcxproj">
       <Project>{b3aa9ea8-6f1d-4e29-8d57-d2b402fe642a}</Project>

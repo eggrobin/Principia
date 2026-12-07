@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{C9878C95-5243-4FD6-929B-9B7098F6DE22}</ProjectGuid>
+    <RootNamespace>mathematica</RootNamespace>
+  </PropertyGroup>
+  <Import Project="$(SolutionDir)principia.props" />
+  <ItemGroup>
+    <ClCompile Include="integrator_plots.cpp" />
+    <ClCompile Include="integrator_plots.ixx" />
+    <ClCompile Include="local_error_analysis.ixx" />
+    <ClCompile Include="retrobop_dynamical_stability.cpp" />
+    <ClCompile Include="retrobop_dynamical_stability.ixx" />
+    <ClInclude Include="local_error_analysis_body.hpp" />
+    <ClCompile Include="error_analysis_test.cpp" />
+    <ClCompile Include="logger_test.cpp" />
+    <ClCompile Include="mathematica_test.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\base\base.vcxproj">
+      <Project>{b18389a0-bfbc-4561-929d-252399f2a4a4}</Project>
+    </ProjectReference>
+  </ItemGroup>
+</Project>
