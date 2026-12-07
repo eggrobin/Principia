@@ -11,7 +11,6 @@
     <ClCompile Include="embedded_explicit_runge_kutta_nyström_integrator_test.cpp" />
     <ClCompile Include="explicit_linear_multistep_integrator_test.cpp" />
     <ClCompile Include="explicit_runge_kutta_integrator_test.cpp" />
-    <ClCompile Include="mock_integrators.ixx" />
     <ClCompile Include="symmetric_linear_multistep_integrator_test.cpp" />
     <ClCompile Include="symplectic_runge_kutta_nyström_integrator_test.cpp" />
     <ClCompile Include="чебышёв_picard_integrator_test.cpp" />
@@ -40,6 +39,9 @@
     </ProjectReference>
     <ProjectReference Include="integrators.vcxproj">
       <Project>{68c90b81-6f60-4733-bb13-cb43e5e05af5}</Project>
+    </ProjectReference>
+    <ProjectReference Include="integrators_mocks.vcxproj">
+      <Project>{48932796-66f9-4011-8253-524c453a6ef6}</Project>
     </ProjectReference>
   </ItemGroup>
 </Project>

@@ -245,6 +245,12 @@
     <Import Project="$(SolutionDir)google_googletest.props" />
   </ImportGroup>
 
+  <ImportGroup Condition="$(ProjectName.EndsWith('_mocks'))">
+    <Import Project="$(SolutionDir)..\Google\googletest\googletest\msvc\portability_macros.props" />
+    <Import Project="$(SolutionDir)google_googlemock.props" />
+    <Import Project="$(SolutionDir)google_googletest.props" />
+  </ImportGroup>
+
   <!--Tools.-->
   <PropertyGroup>
     <!--Protocompiler.-->
