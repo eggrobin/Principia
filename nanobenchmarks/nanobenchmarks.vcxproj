@@ -17,6 +17,8 @@
   <ItemGroup>
     <ClCompile Include="elementary_functions_nanobenchmark.cpp" />
     <ClCompile Include="examples_nanobenchmark.cpp" />
+    <ClCompile Include="flags.cpp" />
+    <ClCompile Include="flags.ixx" />
     <ClCompile Include="flag_parsing.cpp" />
     <ClCompile Include="hermite3_nanobenchmark.cpp" />
     <ClCompile Include="latency_distribution_table.cpp" />
@@ -33,7 +35,7 @@
     <ClCompile Include="flag_parsing.ixx" />
     <ClCompile Include="latency_distribution_table.ixx" />
     <ClInclude Include="microarchitectures_body.hpp" />
-    <ClCompile Include="nanobenchmark.ixx" />
+    <ClInclude Include="nanobenchmark.hpp" />
     <ClInclude Include="nanobenchmark_body.hpp" />
     <ClCompile Include="performance_settings_controller.ixx" />
     <ClCompile Include="microarchitectures.ixx" />
@@ -48,5 +50,14 @@
   </ImportGroup>
   <ImportGroup Label="Shared">
     <Import Project="..\shared\numerics.vcxitems" Label="Shared" />
+    <Import Project="..\shared\geometry.vcxitems" Label="Shared" />
+    <Import Project="..\shared\physics.vcxitems" Label="Shared" />
+    <Import Project="..\shared\quantities.vcxitems" Label="Shared" />
+    <Import Project="..\shared\integrators.vcxitems" Label="Shared" />
+    <Import Project="..\shared\limited_astronomy.vcxitems" Label="Shared" />
+    <Import Project="..\shared\mathematica.vcxitems" Label="Shared" />
+    <Import Project="..\shared\astronomy.vcxitems" Label="Shared" />
+    <Import Project="..\shared\graphics.vcxitems" Label="Shared" />
+    <Import Project="..\shared\testing_utilities.vcxitems" Label="Shared" />
   </ImportGroup>
 </Project>

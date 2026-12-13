@@ -16,7 +16,6 @@
     <ClInclude Include="check_well_formedness.hpp" />
     <ClCompile Include="componentwise.ixx" />
     <ClInclude Include="componentwise_body.hpp" />
-    <ClInclude Include="discrete_trajectory_factories_body.hpp" />
     <ClInclude Include="golden_graphs.hpp" />
     <ClInclude Include="golden_graphs_body.hpp" />
     <ClCompile Include="numerics_matchers.ixx" />

@@ -1,8 +1,13 @@
-export module principia.ksp_plugin.part;
+export module principia.ksp_plugin.pile_up:part;
 
 import std;
 
+import "absl/log/check.h";
+import "base/macros.hpp";  // 🧙 For forward declations.
 import "serialization/ksp_plugin.pb.h";
+
+import :part_subset;
+import :pile_up;
 
 import principia.base.algebra;
 import principia.base.disjoint_sets;
@@ -12,11 +17,10 @@ import principia.geometry.instant;
 import principia.geometry.space;
 import principia.ksp_plugin.frames;
 import principia.ksp_plugin.identification;
-import principia.ksp_plugin.part_subsets;  // 🧙 For Subset<Part>.
-import principia.ksp_plugin.pile_up;
 import principia.physics.degrees_of_freedom;
+import principia.physics.ephemeris;
 import principia.physics.discrete_trajectory;
-import principia.physics.discrete_trajectory_iterator;
+import principia.physics.discrete_trajectory;
 import principia.physics.rigid_motion;
 import principia.physics.tensors;
 import principia.quantities.named_quantities;
@@ -43,6 +47,8 @@ using namespace principia::physics::_rigid_motion;
 using namespace principia::physics::_tensors;
 using namespace principia::quantities::_named_quantities;
 using namespace principia::quantities::_quantities;
+
+export {
 
 // Represents a KSP part.
 class Part final {
@@ -152,6 +158,9 @@ class Part final {
   // be destroyed if this was the last part owning the pile-up.
   void reset_containing_pile_up();
 
+  // Getter for the intrusive `Subset` data structure.
+  not_null<PartSubset::Node*> subset_node() const;
+
   void WriteToMessage(not_null<serialization::Part*> message,
                       PileUp::SerializationIndexForPileUp const&
                           serialization_index_for_pile_up) const;
@@ -222,8 +231,8 @@ class Part final {
   DiscreteTrajectorySegmentIterator<Barycentric> psychohistory_;
 
   // We will use union-find algorithms on `Part`s.
-  not_null<std::unique_ptr<Subset<Part>::Node>> const subset_node_;
-  friend class Subset<Part>::Node;
+  not_null<std::unique_ptr<PartSubset::Node>> const subset_node_;
+  friend class PartSubset::Node;
 
   // Called in the destructor.
   std::function<void()> deletion_callback_;
@@ -235,6 +244,7 @@ InertiaTensor<RigidPart> MakeWaterSphereInertiaTensor(Mass const& mass);
 
 std::ostream& operator<<(std::ostream& out, Part const& part);
 
+}  // export
 }  // namespace internal
 
 export using internal::Part;
@@ -242,22 +252,4 @@ export using internal::MakeWaterSphereInertiaTensor;
 
 }  // namespace _part
 }  // namespace ksp_plugin
-
-namespace base {
-namespace _disjoint_sets {
-namespace internal {
-
-using namespace principia::ksp_plugin::_part;
-
-export {
-
-template<>
-inline not_null<Subset<Part>::Node*> Subset<Part>::Node::Get(Part& element) {
-  return element.subset_node_.get();
-}
-
-}  // export
-}  // namespace internal
-}  // namespace _disjoint_sets
-}  // namespace base
 }  // namespace principia

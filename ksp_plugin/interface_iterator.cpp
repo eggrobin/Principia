@@ -1,10 +1,9 @@
-module principia.ksp_plugin.interface_iterator;
-
 import std;
 
 import "absl/log/check.h";
 import "absl/log/die_if_null.h";
 import "absl/log/log.h";
+import "ksp_plugin/interface.hpp";
 
 import principia.base.not_null;
 import principia.geometry.rp2_point;
@@ -14,9 +13,9 @@ import principia.journal.method;
 import principia.journal.profiles;  // 🧙 For generated profiles.
 import principia.ksp_plugin.frames;
 import principia.ksp_plugin.identification;
-import principia.ksp_plugin.interface;
 import principia.ksp_plugin.iterators;
 import principia.ksp_plugin.renderer;
+import principia.ksp_plugin.vessel;
 import principia.physics.discrete_trajectory;
 import principia.quantities.quantities;
 
@@ -32,6 +31,7 @@ using namespace principia::ksp_plugin::_frames;
 using namespace principia::ksp_plugin::_identification;
 using namespace principia::ksp_plugin::_iterators;
 using namespace principia::ksp_plugin::_renderer;
+using namespace principia::ksp_plugin::_vessel_containers;
 using namespace principia::physics::_discrete_trajectory;
 using namespace principia::quantities::_quantities;
 

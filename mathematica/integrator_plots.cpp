@@ -17,6 +17,8 @@ import principia.geometry.instant;
 import principia.geometry.space;
 import principia.integrators.integrators;
 import principia.integrators.integrators;
+import principia.integrators.integrators;
+import principia.integrators.integrators;
 import principia.integrators.methods;
 import principia.integrators.ordinary_differential_equations;
 import principia.integrators.integrators;

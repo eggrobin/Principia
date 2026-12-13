@@ -17,21 +17,29 @@ export {
 // a single globally unique partition is being built.  If `MakeSingleton` is
 // called on an element `e` of type `T`, all properties of the subset previously
 // containing `e` are invalidated.
-// To use an union-find algorithm on elements of `T`, specialize
-// `Subset<T>::Node::Get`, run `Subset<T>::MakeSingleton` on all elements
-// involved, and proceed with calls to `Subset<T>::Unite` and `Subset<T>::Find`.
-
-// A subset of `T`.
-template<typename T>
+//
+// `T` must export a getter that returns a `Node` owned by a value of `T` in
+// constant time thus:
+//   class T {
+//    public:
+//     not_null<PartSubset::Node*> subset_node() const;
+//   };
+//
+// `Properties` holds any properties about a subset of `T` that can be
+// efficiently maintained when merging (e.g. a list of elements).  It must
+// export a method to do the merge thus:
+//   class MyProperties final {
+//    public:
+//     void MergeWith(MyProperties& other) {}
+//   };
+//
+// To use an union-find algorithm on elements of `T`, run
+// `Subset<T>::MakeSingleton` on all elements involved, and proceed with calls
+// to `Subset<T>::Unite` and `Subset<T>::Find`.
+template<typename T, typename Properties_>
 class Subset final {
  public:
-  // Any properties about a subset of `T` that can be efficiently maintained
-  // when merging (e.g. a list of elements) should be kept in
-  // `Subset<T>::Properties`; specialize it as needed.
-  class Properties final {
-   public:
-    void MergeWith(Properties& other) {}
-  };
+  using Properties = Properties_;
 
   // The `SubsetPropertiesArgs` are forwarded to the constructor of
   // `Properties`; the constructed `Properties` are owned by
@@ -55,11 +63,6 @@ class Subset final {
     Node();
 
    private:
-    // Specialize to return a `Node` owned by `element` (in constant time).  The
-    // compiler will warn about returning from a non-void function if this is
-    // not specialized.
-    static not_null<typename Subset::Node*> Get(T& element) {}
-
     not_null<Node*> Root();
 
     not_null<Node*> parent_;
@@ -68,7 +71,7 @@ class Subset final {
     // Do not require a default constructor for `Properties`.
     std::optional<Properties> properties_;
 
-    friend class Subset<T>;
+    friend class Subset<T, Properties>;
   };
 
   // These operators cannot be defaulted because that would force instantiation

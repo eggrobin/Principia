@@ -6,6 +6,7 @@
   </PropertyGroup>
   <Import Project="$(SolutionDir)principia.props" />
   <ItemGroup>
+    <ClInclude Include="discrete_trajectory_actions.hpp" />
     <ClCompile Include="discrete_trajectory_factories.ixx" />
     <ClInclude Include="discrete_trajectory_factories_body.hpp" />
     <ClCompile Include="integration.ixx" />

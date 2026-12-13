@@ -3,6 +3,7 @@ import std;
 import "absl/status/status.h";
 import "gmock/gmock.h";
 import "gtest/gtest.h";
+import "ksp_plugin/interface.hpp";
 import "testing_utilities/matchers.hpp";  // 🧙 For EXPECT_OK.
 
 import principia.base.not_null;
@@ -10,12 +11,11 @@ import principia.geometry.instant;
 import principia.geometry.orthogonal_map;
 import principia.geometry.permutation;
 import principia.geometry.orthogonal_map;
-import principia.integrators.embedded_explicit_generalized_runge_kutta_nyström_integrator;
+import principia.integrators.integrators;
 import principia.integrators.integrators;
 import principia.integrators.methods;
 import principia.ksp_plugin.frames;
 import principia.ksp_plugin.identification;
-import principia.ksp_plugin.interface;
 import principia.ksp_plugin.plugin;
 import principia.ksp_plugin_test.mock_flight_plan;
 import principia.ksp_plugin_test.mock_manœuvre;

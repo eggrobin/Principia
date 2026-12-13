@@ -11,6 +11,12 @@
     <Import Project="..\shared\numerics.vcxitems" Label="Shared" />
     <Import Project="..\shared\astronomy.vcxitems" Label="Shared" />
     <Import Project="..\shared\version.generated.vcxitems" Label="Shared" />
+    <Import Project="..\shared\quantities.vcxitems" Label="Shared" />
+    <Import Project="..\shared\physics.vcxitems" Label="Shared" />
+    <Import Project="..\shared\limited_astronomy.vcxitems" Label="Shared" />
+    <Import Project="..\shared\integrators.vcxitems" Label="Shared" />
+    <Import Project="..\shared\graphics.vcxitems" Label="Shared" />
+    <Import Project="..\shared\testing_utilities.vcxitems" Label="Shared" />
   </ImportGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" />
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
@@ -37,9 +43,16 @@
     <ClCompile Include="identification.ixx" />
     <ClCompile Include="integrators.ixx" />
     <ClCompile Include="iterators.ixx" />
+    <ClCompile Include="part_subset.cpp" />
+    <ClCompile Include="part_subset.ixx" />
+    <ClCompile Include="vessel_containers.cpp" />
+    <ClCompile Include="vessel_containers.ixx" />
+    <ClCompile Include="vessel_primary_interface.ixx" />
+    <ClInclude Include="interface.hpp" />
     <ClInclude Include="iterators_body.hpp" />
     <ClCompile Include="orbit_analyser.ixx" />
-    <ClCompile Include="part_subsets.ixx" />
+    <ClCompile Include="part_containers.cpp" />
+    <ClCompile Include="part_containers.ixx" />
     <ClCompile Include="pile_up.ixx" />
     <ClCompile Include="flight_plan.ixx" />
     <ClCompile Include="frames.ixx" />
@@ -55,10 +68,10 @@
     <ClCompile Include="manœuvre.ixx" />
     <ClInclude Include="manœuvre_body.hpp" />
     <ClCompile Include="part.ixx" />
+    <ClCompile Include="pile_up_primary_interface.ixx" />
     <ClCompile Include="planetarium.ixx" />
     <ClInclude Include="planetarium_body.hpp" />
     <ClCompile Include="plugin.ixx" />
-    <ClCompile Include="interface.ixx" />
     <ClCompile Include="plugin_reader.ixx" />
     <ClCompile Include="renderer.ixx" />
     <ClInclude Include="resource.h" />
@@ -71,7 +84,6 @@
     <ClCompile Include="flight_plan_optimization_driver.cpp" />
     <ClCompile Include="flight_plan_optimizer.cpp" />
     <ClCompile Include="geometric_potential_plotter.cpp" />
-    <ClCompile Include="identification.cpp" />
     <ClCompile Include="integrators.cpp" />
     <ClCompile Include="interface.cpp" />
     <ClCompile Include="interface_celestial.cpp" />
@@ -86,7 +98,6 @@
     <ClCompile Include="interface_vessel.cpp" />
     <ClCompile Include="orbit_analyser.cpp" />
     <ClCompile Include="part.cpp" />
-    <ClCompile Include="part_subsets.cpp" />
     <ClCompile Include="pile_up.cpp" />
     <ClCompile Include="planetarium.cpp" />
     <ClCompile Include="plugin.cpp" />

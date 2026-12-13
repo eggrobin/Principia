@@ -1,11 +1,11 @@
-export module principia.ksp_plugin.interface;
-
 import std;
 
+import "absl/log/check.h";
+import "absl/log/log.h";
 import "absl/status/status.h";
-import "absl/strings/str_split.h";
+import "base/macros.hpp";  // 🧙 For PRINCIPIA_DLL.
 
-import principia.astronomy.лидов;
+import principia.astronomy.orbital_elements;
 import principia.base.array;
 import principia.base.not_null;
 import principia.base.pull_serializer;
@@ -13,22 +13,15 @@ import principia.base.push_deserializer;
 import principia.base.push_pull_callback;
 import principia.geometry.grassmann;
 import principia.geometry.instant;
-import principia.geometry.orthogonal_map;
-import principia.geometry.permutation;
+import principia.geometry.interval;
 import principia.geometry.quaternion;
 import principia.geometry.r3_element;
 import principia.geometry.r3x3_matrix;
-import principia.geometry.orthogonal_map;
 import principia.geometry.rp2_point;
-import principia.geometry.sign;
 import principia.geometry.space;
-import principia.geometry.space_transformations;
 import principia.graphics.colours;
-import principia.graphics.graph;
-import principia.integrators.integrators;
 import principia.ksp_plugin.flight_plan;
 import principia.ksp_plugin.frames;
-import principia.ksp_plugin.identification;
 import principia.ksp_plugin.iterators;
 import principia.ksp_plugin.orbit_analyser;
 import principia.ksp_plugin.pile_up;
@@ -37,7 +30,6 @@ import principia.ksp_plugin.plugin;
 import principia.ksp_plugin.plugin_reader;
 import principia.ksp_plugin.renderer;
 import principia.ksp_plugin.vessel;
-import principia.numerics.elementary_functions;
 import principia.physics.apsides;
 import principia.physics.degrees_of_freedom;
 import principia.physics.discrete_trajectory;
@@ -45,7 +37,6 @@ import principia.physics.ephemeris;
 import principia.physics.kepler_orbit;
 import principia.physics.reference_frame;
 import principia.physics.rigid_motion;
-import principia.physics.reference_frame;
 import principia.physics.tensors;
 import principia.quantities.named_quantities;
 import principia.quantities.quantities;
@@ -89,8 +80,6 @@ using namespace principia::physics::_rigid_reference_frame;
 using namespace principia::physics::_tensors;
 using namespace principia::quantities::_named_quantities;
 using namespace principia::quantities::_quantities;
-
-export {
 
 // Takes ownership of `**pointer` and returns it to the caller.  Nulls
 // `*pointer`.  `pointer` must not be null.  No transfer of ownership of
@@ -259,7 +248,6 @@ not_null<OrbitAnalysis*> NewOrbitAnalysis(
 
 FlightPlan& GetFlightPlan(Plugin const& plugin, char const* vessel_guid);
 
-}  // export
 }  // namespace interface
 }  // namespace principia
 

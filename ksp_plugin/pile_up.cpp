@@ -1,4 +1,4 @@
-module principia.ksp_plugin.pile_up;
+module principia.ksp_plugin.pile_up:pile_up.cpp;
 
 import std;
 
@@ -6,15 +6,17 @@ import "absl/log/check.h";
 import "absl/log/log.h";
 import "absl/synchronization/mutex.h";
 
+import :part;
+import :pile_up;
+
 import principia.base.map_util;
 import principia.geometry.identity;
 import principia.geometry.orthogonal_map;
 import principia.geometry.quaternion;
 import principia.geometry.orthogonal_map;
-import principia.geometry.signature;
+import principia.geometry.orthogonal_map;
 import principia.geometry.space;
 import principia.ksp_plugin.integrators;
-import principia.ksp_plugin.part;
 import principia.numerics.davenport_q_method;
 import principia.quantities.si;
 

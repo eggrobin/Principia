@@ -27,5 +27,4 @@
     </ProjectReference>
   </ItemGroup>
   <Import Project="$(SolutionDir)principia.props" />
-  <ImportGroup Label="Shared" />
 </Project>

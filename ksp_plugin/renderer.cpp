@@ -6,8 +6,9 @@ import "absl/log/check.h";
 import "absl/log/log.h";
 
 import principia.geometry.grassmann;
+import principia.geometry.orthogonal_map;
 import principia.geometry.permutation;
-import principia.physics.body_centred_body_direction_reference_frame;
+import principia.physics.reference_frame;
 
 namespace principia {
 namespace ksp_plugin {
