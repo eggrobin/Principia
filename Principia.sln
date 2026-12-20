@@ -211,6 +211,8 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "journal_tests", "journal\jo
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ksp_plugin.2", "ksp_plugin\ksp_plugin.2.vcxproj", "{A11B893F-19CE-41E9-A96E-5F12F19BB643}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ksp_plugin_dll", "ksp_plugin\ksp_plugin_dll.vcxproj", "{2705B041-5EF0-40C4-98B1-D0DD180141E9}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
@@ -959,6 +961,22 @@ Global
 		{A11B893F-19CE-41E9-A96E-5F12F19BB643}.Release|x64.Build.0 = Release|x64
 		{A11B893F-19CE-41E9-A96E-5F12F19BB643}.Release|x64_AVX_FMA.ActiveCfg = Release|x64
 		{A11B893F-19CE-41E9-A96E-5F12F19BB643}.Release|x64_AVX_FMA.Build.0 = Release|x64
+		{2705B041-5EF0-40C4-98B1-D0DD180141E9}.Debug|x64.ActiveCfg = Debug|x64
+		{2705B041-5EF0-40C4-98B1-D0DD180141E9}.Debug|x64.Build.0 = Debug|x64
+		{2705B041-5EF0-40C4-98B1-D0DD180141E9}.Debug|x64_AVX_FMA.ActiveCfg = Debug|x64
+		{2705B041-5EF0-40C4-98B1-D0DD180141E9}.Debug|x64_AVX_FMA.Build.0 = Debug|x64
+		{2705B041-5EF0-40C4-98B1-D0DD180141E9}.Release KSP 1.7.3|x64.ActiveCfg = Release|x64
+		{2705B041-5EF0-40C4-98B1-D0DD180141E9}.Release KSP 1.7.3|x64.Build.0 = Release|x64
+		{2705B041-5EF0-40C4-98B1-D0DD180141E9}.Release KSP 1.7.3|x64_AVX_FMA.ActiveCfg = Release|x64
+		{2705B041-5EF0-40C4-98B1-D0DD180141E9}.Release KSP 1.7.3|x64_AVX_FMA.Build.0 = Release|x64
+		{2705B041-5EF0-40C4-98B1-D0DD180141E9}.Release_LLVM|x64.ActiveCfg = Release_LLVM|x64
+		{2705B041-5EF0-40C4-98B1-D0DD180141E9}.Release_LLVM|x64.Build.0 = Release_LLVM|x64
+		{2705B041-5EF0-40C4-98B1-D0DD180141E9}.Release_LLVM|x64_AVX_FMA.ActiveCfg = Release_LLVM|x64
+		{2705B041-5EF0-40C4-98B1-D0DD180141E9}.Release_LLVM|x64_AVX_FMA.Build.0 = Release_LLVM|x64
+		{2705B041-5EF0-40C4-98B1-D0DD180141E9}.Release|x64.ActiveCfg = Release|x64
+		{2705B041-5EF0-40C4-98B1-D0DD180141E9}.Release|x64.Build.0 = Release|x64
+		{2705B041-5EF0-40C4-98B1-D0DD180141E9}.Release|x64_AVX_FMA.ActiveCfg = Release|x64
+		{2705B041-5EF0-40C4-98B1-D0DD180141E9}.Release|x64_AVX_FMA.Build.0 = Release|x64
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

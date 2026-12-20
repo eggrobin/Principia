@@ -54,7 +54,8 @@
     <!--Special projects.  Must default to true for Clang Power Tools to get the includes right.-->
     <PrincipiaBenchmarkProject>true</PrincipiaBenchmarkProject>
     <PrincipiaBenchmarkProject Condition="$(ProjectName) != benchmarks and
-                                          $(ProjectName) != ksp_plugin_test">false</PrincipiaBenchmarkProject>
+                                          $(ProjectName) != ksp_plugin_test and
+                                          $(ProjectName) != journal_tests">false</PrincipiaBenchmarkProject>
     <PrincipiaTestProject>false</PrincipiaTestProject>
     <PrincipiaTestProject Condition="$(ProjectName) == ksp_plugin_test or
                                      $(ProjectName.EndsWith('_tests'))">true</PrincipiaTestProject>

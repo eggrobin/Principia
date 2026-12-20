@@ -29,20 +29,20 @@
     <ClCompile Include="recorder.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="profiles.cpp">
-      <Filter>Header Files</Filter>
-    </ClCompile>
-    <ClCompile Include="profiles.generated.cc">
-      <Filter>Header Files</Filter>
-    </ClCompile>
     <ClCompile Include="profiles.ixx">
       <Filter>Header Files</Filter>
     </ClCompile>
     <ClCompile Include="player.cpp">
-      <Filter>Header Files</Filter>
+      <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="player.generated.cc">
-      <Filter>Header Files</Filter>
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="profiles.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="profiles.generated.cc">
+      <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
