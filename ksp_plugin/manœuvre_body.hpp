@@ -131,7 +131,8 @@ Manœuvre<InertialFrame, Frame>::Intensity::ReadFromMessage(
      _MSC_FULL_VER == 195'236'725 || \
      _MSC_FULL_VER == 195'236'815 || \
      _MSC_FULL_VER == 195'336'930 || \
-     _MSC_FULL_VER == 195'337'019)
+     _MSC_FULL_VER == 195'337'019 || \
+     _MSC_FULL_VER == 195'337'101)
   std::abort();
 #endif
 }

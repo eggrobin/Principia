@@ -14,43 +14,43 @@
     <ClCompile Include="method.ixx">
       <Filter>Header Files</Filter>
     </ClCompile>
-    <ClCompile Include="player.ixx">
-      <Filter>Header Files</Filter>
-    </ClCompile>
-    <ClCompile Include="profiles.ixx">
-      <Filter>Header Files</Filter>
-    </ClCompile>
     <ClCompile Include="recorder.ixx">
       <Filter>Header Files</Filter>
     </ClCompile>
     <ClInclude Include="method_body.hpp">
       <Filter>Source Files</Filter>
     </ClInclude>
-    <ClInclude Include="player_body.hpp">
-      <Filter>Source Files</Filter>
-    </ClInclude>
-    <ClInclude Include="profiles.generated.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClCompile Include="concepts.ixx">
       <Filter>Header Files</Filter>
     </ClCompile>
-  </ItemGroup>
-  <ItemGroup>
-    <ClCompile Include="player.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="profiles.cpp">
-      <Filter>Source Files</Filter>
+    <ClCompile Include="player.ixx">
+      <Filter>Header Files</Filter>
     </ClCompile>
     <ClCompile Include="recorder.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="profiles.cpp">
+      <Filter>Header Files</Filter>
+    </ClCompile>
     <ClCompile Include="profiles.generated.cc">
-      <Filter>Source Files</Filter>
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="profiles.ixx">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="player.cpp">
+      <Filter>Header Files</Filter>
     </ClCompile>
     <ClCompile Include="player.generated.cc">
-      <Filter>Source Files</Filter>
+      <Filter>Header Files</Filter>
     </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="profiles.generated.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="player_body.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>

@@ -133,9 +133,6 @@
     <ClCompile Include="integrators.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="interface_renderer.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
     <ClCompile Include="planetarium.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
