@@ -50,17 +50,11 @@
     <ClCompile Include="interface_renderer_test.cpp">
       <Filter>Test Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\ksp_plugin\interface_renderer.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
     <ClCompile Include="interface_flight_plan_test.cpp">
       <Filter>Test Files</Filter>
     </ClCompile>
     <ClCompile Include="renderer_test.cpp">
       <Filter>Test Files</Filter>
-    </ClCompile>
-    <ClCompile Include="..\ksp_plugin\renderer.cpp">
-      <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="planetarium_test.cpp">
       <Filter>Test Files</Filter>
