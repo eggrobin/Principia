@@ -82,7 +82,7 @@
   <!--Target.-->
   <PropertyGroup>
     <ConfigurationType>StaticLibrary</ConfigurationType>
-    <ConfigurationType Condition="$(ProjectName) == ksp_plugin">DynamicLibrary</ConfigurationType>
+    <ConfigurationType Condition="$(ProjectName) == ksp_plugin_dll">DynamicLibrary</ConfigurationType>
     <ConfigurationType Condition="$(PrincipiaMainProject)">Application</ConfigurationType>
   </PropertyGroup>
   <ItemDefinitionGroup Condition="$(ConfigurationType)==Application">
@@ -277,7 +277,7 @@
     </ProjectReference>
   </ItemGroup>
 
-  <PropertyGroup Condition="$(ProjectName) == ksp_plugin">
+  <PropertyGroup Condition="$(ProjectName) == ksp_plugin_dll">
     <TargetName>principia</TargetName>
   </PropertyGroup>
   <!--Copy DLLs to GameData.-->

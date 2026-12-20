@@ -10,8 +10,6 @@
     <ClCompile Include="concepts.ixx" />
     <ClCompile Include="method.ixx" />
     <ClInclude Include="method_body.hpp" />
-    <ClCompile Include="player.ixx" />
-    <ClInclude Include="player_body.hpp" />
     <ClInclude Include="profiles.generated.h">
       <ExcludedFromBuild>true</ExcludedFromBuild>
     </ClInclude>
@@ -19,10 +17,6 @@
     <ClCompile Include="recorder.ixx" />
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="player.cpp" />
-    <ClCompile Include="player.generated.cc">
-      <ExcludedFromBuild>true</ExcludedFromBuild>
-    </ClCompile>
     <ClCompile Include="profiles.cpp" />
     <ClCompile Include="profiles.generated.cc">
       <ExcludedFromBuild>true</ExcludedFromBuild>
