@@ -31,9 +31,6 @@
     <ClCompile Include="hierarchical_system_test.cpp" />
     <ClCompile Include="jacobi_coordinates_test.cpp" />
     <ClCompile Include="kepler_orbit_test.cpp" />
-    <ClCompile Include="mock_continuous_trajectory.ixx" />
-    <ClCompile Include="mock_ephemeris.ixx" />
-    <ClCompile Include="mock_rigid_reference_frame.ixx" />
     <ClCompile Include="protector_test.cpp" />
     <ClCompile Include="rigid_motion_test.cpp" />
     <ClCompile Include="ephemeris_test.cpp" />
@@ -52,9 +49,6 @@
     </ProjectReference>
     <ProjectReference Include="..\integrators\integrators.vcxproj">
       <Project>{68c90b81-6f60-4733-bb13-cb43e5e05af5}</Project>
-    </ProjectReference>
-    <ProjectReference Include="..\integrators\integrators_mocks.vcxproj">
-      <Project>{48932796-66f9-4011-8253-524c453a6ef6}</Project>
     </ProjectReference>
     <ProjectReference Include="..\mathematica\mathematica.vcxproj">
       <Project>{83a31da7-3f62-464d-9f6b-09cce07a865a}</Project>
