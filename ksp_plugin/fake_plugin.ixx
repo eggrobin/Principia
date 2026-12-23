@@ -1,4 +1,4 @@
-export module principia.ksp_plugin_test.fake_plugin;
+export module principia.ksp_plugin.fake_plugin;
 
 import std;
 
@@ -11,7 +11,7 @@ import principia.physics.kepler_orbit;
 import principia.physics.solar_system;
 
 namespace principia {
-namespace ksp_plugin_test {
+namespace ksp_plugin {
 namespace _fake_plugin {
 namespace internal {
 
@@ -46,5 +46,5 @@ class FakePlugin : public Plugin {
 export using internal::FakePlugin;
 
 }  // namespace _fake_plugin
-}  // namespace ksp_plugin_test
+}  // namespace ksp_plugin
 }  // namespace principia

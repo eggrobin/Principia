@@ -1,4 +1,4 @@
-export module principia.ksp_plugin_test.mock_flight_plan;
+export module principia.ksp_plugin.mock_flight_plan;
 
 import "absl/status/status.h";
 import "base/macros.hpp";  // 🧙 For PRINCIPIA_COMPILER_MSVC.
@@ -86,7 +86,4 @@ export using internal::MockFlightPlan;
 export namespace _mock_flight_plan = _flight_plan;
 
 }  // namespace ksp_plugin
-
-export namespace ksp_plugin_test = ksp_plugin;
-
 }  // namespace principia

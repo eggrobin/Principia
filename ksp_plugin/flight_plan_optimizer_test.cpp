@@ -26,7 +26,7 @@ import principia.ksp_plugin.flight_plan;
 import principia.ksp_plugin.flight_plan_optimizer;
 import principia.ksp_plugin.frames;
 import principia.ksp_plugin.plugin;
-import principia.ksp_plugin_test.plugin_io;
+import principia.ksp_plugin.plugin_io;
 import principia.numerics.transposed_view;
 import principia.physics.apsides;
 import principia.physics.reference_frame;
@@ -68,7 +68,7 @@ using namespace principia::ksp_plugin::_flight_plan;
 using namespace principia::ksp_plugin::_flight_plan_optimizer;
 using namespace principia::ksp_plugin::_frames;
 using namespace principia::ksp_plugin::_plugin;
-using namespace principia::ksp_plugin_test::_plugin_io;
+using namespace principia::ksp_plugin::_plugin_io;
 using namespace principia::numerics::_transposed_view;
 using namespace principia::physics::_apsides;
 using namespace principia::physics::_body_centred_non_rotating_reference_frame;
@@ -158,7 +158,7 @@ class FlightPlanOptimizerTest : public testing::Test {
 
   void ReadReachFlightPlan() {
     plugin_ = ReadPluginFromFile(
-        SOLUTION_DIR / "ksp_plugin_test" / "saves" / "3072.proto.b64",
+        SOLUTION_DIR / "ksp_plugin" / "saves" / "3072.proto.b64",
         /*compressor=*/"gipfeli",
         /*encoder=*/"base64");
 

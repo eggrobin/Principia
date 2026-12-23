@@ -1,4 +1,4 @@
-export module principia.ksp_plugin_test.mock_vessel;
+export module principia.ksp_plugin.mock_vessel;
 
 import std;
 
@@ -94,7 +94,4 @@ export using internal::MockVessel;
 export namespace _mock_vessel = _vessel;
 
 }  // namespace ksp_plugin
-
-export namespace ksp_plugin_test = ksp_plugin;
-
 }  // namespace principia

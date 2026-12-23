@@ -1,4 +1,4 @@
-module principia.ksp_plugin_test.fake_plugin;
+module principia.ksp_plugin.fake_plugin;
 
 import std;
 
@@ -11,7 +11,7 @@ import principia.quantities.si;
 import principia.testing_utilities.solar_system_factory;
 
 namespace principia {
-namespace ksp_plugin_test {
+namespace ksp_plugin {
 namespace _fake_plugin {
 namespace internal {
 
@@ -82,5 +82,5 @@ Vessel& FakePlugin::AddVesselInEarthOrbit(
 
 }  // namespace internal
 }  // namespace _fake_plugin
-}  // namespace ksp_plugin_test
+}  // namespace ksp_plugin
 }  // namespace principia

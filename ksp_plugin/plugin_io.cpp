@@ -1,4 +1,4 @@
-module principia.ksp_plugin_test.plugin_io;
+module principia.ksp_plugin.plugin_io;
 
 import std;
 
@@ -13,7 +13,7 @@ import principia.ksp_plugin.plugin_reader;
 import principia.testing_utilities.serialization;
 
 namespace principia {
-namespace ksp_plugin_test {
+namespace ksp_plugin {
 namespace _plugin_io {
 namespace internal {
 
@@ -114,5 +114,5 @@ void WritePluginToFile(std::filesystem::path const& filename,
 
 }  // namespace internal
 }  // namespace _plugin_io
-}  // namespace ksp_plugin_test
+}  // namespace ksp_plugin
 }  // namespace principia

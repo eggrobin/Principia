@@ -1,4 +1,4 @@
-export module principia.ksp_plugin_test.mock_celestial;
+export module principia.ksp_plugin.mock_celestial;
 
 import "gmock/gmock.h";
 
@@ -53,7 +53,4 @@ export using internal::MockCelestial;
 export namespace _mock_celestial = _celestial;
 
 }  // namespace ksp_plugin
-
-export namespace ksp_plugin_test = ksp_plugin;
-
 }  // namespace principia

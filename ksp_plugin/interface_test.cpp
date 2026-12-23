@@ -21,8 +21,8 @@ import principia.journal.recorder;
 import principia.ksp_plugin.frames;
 import principia.ksp_plugin.identification;
 import principia.ksp_plugin.plugin;
-import principia.ksp_plugin_test.mock_plugin;
-import principia.ksp_plugin_test.mock_renderer;
+import principia.ksp_plugin.mock_plugin;
+import principia.ksp_plugin.mock_renderer;
 import principia.physics.degrees_of_freedom;
 import principia.physics.frame_field;
 import principia.physics.body;
@@ -61,8 +61,8 @@ using namespace principia::journal::_recorder;
 using namespace principia::ksp_plugin::_frames;
 using namespace principia::ksp_plugin::_identification;
 using namespace principia::ksp_plugin::_plugin;
-using namespace principia::ksp_plugin_test::_mock_plugin;
-using namespace principia::ksp_plugin_test::_mock_renderer;
+using namespace principia::ksp_plugin::_mock_plugin;
+using namespace principia::ksp_plugin::_mock_renderer;
 using namespace principia::physics::_degrees_of_freedom;
 using namespace principia::physics::_frame_field;
 using namespace principia::physics::_massive_body;
@@ -112,9 +112,9 @@ class InterfaceTestWithoutPlugin : public testing::Test {
   InterfaceTestWithoutPlugin()
       : // Use PluginTest.Serialization to create these files.  // NOLINT
         hexadecimal_simple_plugin_(ReadFromHexadecimalFile(
-            SOLUTION_DIR / "ksp_plugin_test" / "simple_plugin.proto.hex")),
+            SOLUTION_DIR / "ksp_plugin" / "simple_plugin.proto.hex")),
         serialized_simple_plugin_(ReadFromBinaryFile(
-            SOLUTION_DIR / "ksp_plugin_test" / "simple_plugin.proto.bin")) {}
+            SOLUTION_DIR / "ksp_plugin" / "simple_plugin.proto.bin")) {}
 
   MockRenderer renderer_;
   std::string const hexadecimal_simple_plugin_;

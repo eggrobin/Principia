@@ -1,4 +1,4 @@
-export module principia.ksp_plugin_test.plugin_io;
+export module principia.ksp_plugin.plugin_io;
 
 import std;
 
@@ -6,7 +6,7 @@ import principia.base.not_null;
 import principia.ksp_plugin.plugin;
 
 namespace principia {
-namespace ksp_plugin_test {
+namespace ksp_plugin {
 namespace _plugin_io {
 namespace internal {
 
@@ -49,5 +49,5 @@ export using internal::ReadPluginFromFile;
 export using internal::WritePluginToFile;
 
 }  // namespace _plugin_io
-}  // namespace ksp_plugin_test
+}  // namespace ksp_plugin
 }  // namespace principia

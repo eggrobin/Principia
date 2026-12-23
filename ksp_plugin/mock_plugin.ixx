@@ -1,4 +1,4 @@
-export module principia.ksp_plugin_test.mock_plugin;
+export module principia.ksp_plugin.mock_plugin;
 
 import std;
 
@@ -208,7 +208,4 @@ export using internal::MockPlugin;
 export namespace _mock_plugin = _plugin;
 
 }  // namespace ksp_plugin
-
-export namespace ksp_plugin_test = ksp_plugin;
-
 }  // namespace principia

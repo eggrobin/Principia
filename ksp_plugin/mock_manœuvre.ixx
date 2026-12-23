@@ -1,4 +1,4 @@
-export module principia.ksp_plugin_test.mock_manœuvre;
+export module principia.ksp_plugin.mock_manœuvre;
 
 import "gmock/gmock.h";
 
@@ -54,7 +54,4 @@ export using internal::MockManœuvre;
 export namespace _mock_manœuvre = _manœuvre;
 
 }  // namespace ksp_plugin
-
-export namespace ksp_plugin_test = ksp_plugin;
-
 }  // namespace principia

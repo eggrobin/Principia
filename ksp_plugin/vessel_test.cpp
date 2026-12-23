@@ -27,7 +27,7 @@ import principia.ksp_plugin.integrators;
 import principia.ksp_plugin.pile_up;
 import principia.ksp_plugin.plugin;
 import principia.ksp_plugin.vessel;
-import principia.ksp_plugin_test.plugin_io;
+import principia.ksp_plugin.plugin_io;
 import principia.physics.reference_frame;
 import principia.physics.degrees_of_freedom;
 import principia.physics.discrete_trajectory;
@@ -79,7 +79,7 @@ using namespace principia::ksp_plugin::_part;
 using namespace principia::ksp_plugin::_pile_up;
 using namespace principia::ksp_plugin::_plugin;
 using namespace principia::ksp_plugin::_vessel;
-using namespace principia::ksp_plugin_test::_plugin_io;
+using namespace principia::ksp_plugin::_plugin_io;
 using namespace principia::physics::_body_surface_reference_frame;
 using namespace principia::physics::_degrees_of_freedom;
 using namespace principia::physics::_discrete_trajectory;
@@ -990,7 +990,7 @@ TEST_F(VesselTest, TailSerialization) {
 TEST_F(VesselTest, Reanimator) {
   absl::SetStderrThreshold(absl::LogSeverityAtLeast::kInfo);
   not_null<std::unique_ptr<Plugin const>> const plugin = ReadPluginFromFile(
-      SOLUTION_DIR / "ksp_plugin_test" / "reanimation test.proto.b64",
+      SOLUTION_DIR / "ksp_plugin" / "reanimation test.proto.b64",
       /*compressor=*/"gipfeli",
       /*encoder=*/"base64");
 

@@ -1,4 +1,4 @@
-export module principia.ksp_plugin_test.mock_planetarium;
+export module principia.ksp_plugin.mock_planetarium;
 
 import "gmock/gmock.h";
 
@@ -66,7 +66,4 @@ export using internal::MockPlanetarium;
 export namespace _mock_planetarium = _planetarium;
 
 }  // namespace ksp_plugin
-
-export namespace ksp_plugin_test = ksp_plugin;
-
 }  // namespace principia

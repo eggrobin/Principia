@@ -11,7 +11,7 @@ import principia.ksp_plugin.identification;
 import principia.ksp_plugin.iterators;
 import principia.ksp_plugin.pile_up;
 import principia.ksp_plugin.plugin;
-import principia.ksp_plugin_test.plugin_io;
+import principia.ksp_plugin.plugin_io;
 import principia.quantities.named_quantities;
 import principia.quantities.quantities;
 import principia.quantities.si;
@@ -34,7 +34,7 @@ using namespace principia::ksp_plugin::_identification;
 using namespace principia::ksp_plugin::_iterators;
 using namespace principia::ksp_plugin::_pile_up;
 using namespace principia::ksp_plugin::_plugin;
-using namespace principia::ksp_plugin_test::_plugin_io;
+using namespace principia::ksp_plugin::_plugin_io;
 using namespace principia::quantities::_named_quantities;
 using namespace principia::quantities::_quantities;
 using namespace principia::quantities::_si;
@@ -43,7 +43,7 @@ using namespace principia::testing_utilities::_serialization;
 void BM_PluginIntegrationBenchmark(benchmark::State& state) {
   auto const plugin = Plugin::ReadFromMessage(
       ParseFromBytes<serialization::Plugin>(ReadFromBinaryFile(
-          SOLUTION_DIR / "ksp_plugin_test" / "3 vessels.proto.bin")));
+          SOLUTION_DIR / "ksp_plugin" / "3 vessels.proto.bin")));
 
   std::vector<GUID> const vessel_guids = {
       "70ff8dc0-a4dd-4b8c-868b-35ddb01e32bc",
@@ -80,7 +80,7 @@ void BM_PluginSerializationBenchmark(benchmark::State& state) {
 
   // First, construct a plugin by reading a file.
   auto const plugin = ReadPluginFromFile(
-      SOLUTION_DIR / "ksp_plugin_test" / "large_plugin.proto.gipfeli.hex",
+      SOLUTION_DIR / "ksp_plugin" / "large_plugin.proto.gipfeli.hex",
       compressor,
       encoder);
 
@@ -111,7 +111,7 @@ void BM_PluginDeserializationBenchmark(benchmark::State& state) {
   std::int64_t bytes_processed = 0;
   for (auto _ : state) {
     auto const plugin = ReadPluginFromFile(
-        SOLUTION_DIR / "ksp_plugin_test" / "large_plugin.proto.gipfeli.hex",
+        SOLUTION_DIR / "ksp_plugin" / "large_plugin.proto.gipfeli.hex",
         compressor,
         encoder,
         bytes_processed);
@@ -124,7 +124,7 @@ BENCHMARK(BM_PluginSerializationBenchmark)->Unit(benchmark::kMillisecond);
 BENCHMARK(BM_PluginDeserializationBenchmark)->Unit(benchmark::kMillisecond);
 BENCHMARK(BM_PluginIntegrationBenchmark)->Unit(benchmark::kMillisecond);
 
-// .\Release\x64\ksp_plugin_test_tests.exe --gtest_filter=PluginBenchmark.DISABLED_All --gtest_also_run_disabled_tests  // NOLINT
+// .\Release\x64\ksp_plugin_tests.exe --gtest_filter=PluginBenchmark.DISABLED_All --gtest_also_run_disabled_tests  // NOLINT
 TEST(PluginBenchmark, DISABLED_All) {
   benchmark::RunSpecifiedBenchmarks();
 }

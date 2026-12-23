@@ -1,4 +1,4 @@
-export module principia.ksp_plugin_test.mock_renderer;
+export module principia.ksp_plugin.mock_renderer;
 
 import std;
 
@@ -11,7 +11,7 @@ import principia.geometry.space;
 import principia.geometry.space_transformations;
 import principia.ksp_plugin.frames;
 import principia.ksp_plugin.renderer;  // 🧙 For Renderer.
-import principia.ksp_plugin_test.mock_celestial;
+import principia.ksp_plugin.mock_celestial;
 import principia.physics.mock_rigid_reference_frame;
 import principia.physics.reference_frame;
 
@@ -28,7 +28,7 @@ using namespace principia::geometry::_space;
 using namespace principia::geometry::_space_transformations;
 using namespace principia::ksp_plugin::_frames;
 using namespace principia::ksp_plugin::_renderer;
-using namespace principia::ksp_plugin_test::_mock_celestial;
+using namespace principia::ksp_plugin::_mock_celestial;
 using namespace principia::physics::_mock_rigid_reference_frame;
 using namespace principia::physics::_rigid_reference_frame;
 
@@ -81,7 +81,4 @@ export using internal::MockRenderer;
 export namespace _mock_renderer = _renderer;
 
 }  // namespace ksp_plugin
-
-export namespace ksp_plugin_test = ksp_plugin;
-
 }  // namespace principia

@@ -12,9 +12,9 @@ import principia.geometry.orthogonal_map;
 import principia.geometry.space_transformations;
 import principia.ksp_plugin.frames;
 import principia.ksp_plugin.planetarium;
-import principia.ksp_plugin_test.mock_planetarium;
-import principia.ksp_plugin_test.mock_plugin;
-import principia.ksp_plugin_test.mock_renderer;
+import principia.ksp_plugin.mock_planetarium;
+import principia.ksp_plugin.mock_plugin;
+import principia.ksp_plugin.mock_renderer;
 import principia.quantities.numbers;  // 🧙 For π.
 
 namespace principia {
@@ -34,9 +34,9 @@ using namespace principia::geometry::_rotation;
 using namespace principia::geometry::_space_transformations;
 using namespace principia::ksp_plugin::_frames;
 using namespace principia::ksp_plugin::_planetarium;
-using namespace principia::ksp_plugin_test::_mock_planetarium;
-using namespace principia::ksp_plugin_test::_mock_plugin;
-using namespace principia::ksp_plugin_test::_mock_renderer;
+using namespace principia::ksp_plugin::_mock_planetarium;
+using namespace principia::ksp_plugin::_mock_plugin;
+using namespace principia::ksp_plugin::_mock_renderer;
 
 class InterfacePlanetariumTest : public ::testing::Test {
  protected:
