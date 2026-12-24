@@ -212,6 +212,8 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ksp_plugin_tests", "ksp_plu
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "physics_mocks", "physics\physics_mocks.vcxproj", "{0650D9F4-0975-4942-9AB8-6A1FFF51135D}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ksp_plugin_interface", "ksp_plugin\ksp_plugin_interface.vcxitems", "{A25A46CD-FC83-4528-9BDD-1DF6459E794E}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
@@ -1017,6 +1019,7 @@ Global
 		shared\limited_astronomy.vcxitems*{20c9d292-5155-4e8a-9c6c-ffb761ea2c5d}*SharedItemsImports = 4
 		shared\numerics.vcxitems*{20c9d292-5155-4e8a-9c6c-ffb761ea2c5d}*SharedItemsImports = 4
 		shared\quantities.vcxitems*{20c9d292-5155-4e8a-9c6c-ffb761ea2c5d}*SharedItemsImports = 4
+		ksp_plugin\ksp_plugin_interface.vcxitems*{2705b041-5ef0-40c4-98b1-d0dd180141e9}*SharedItemsImports = 4
 		shared\astronomy.vcxitems*{7cca653c-2e8f-4ffd-9e9f-bee590f3efab}*SharedItemsImports = 4
 		shared\geometry.vcxitems*{7cca653c-2e8f-4ffd-9e9f-bee590f3efab}*SharedItemsImports = 4
 		shared\graphics.vcxitems*{7cca653c-2e8f-4ffd-9e9f-bee590f3efab}*SharedItemsImports = 4
@@ -1051,5 +1054,7 @@ Global
 		shared\physics.vcxitems*{86aff67d-38cd-487e-b4c1-b93984a9ed0d}*SharedItemsImports = 4
 		shared\quantities.vcxitems*{86aff67d-38cd-487e-b4c1-b93984a9ed0d}*SharedItemsImports = 4
 		shared\testing_utilities.vcxitems*{86aff67d-38cd-487e-b4c1-b93984a9ed0d}*SharedItemsImports = 4
+		ksp_plugin\ksp_plugin_interface.vcxitems*{a11b893f-19ce-41e9-a96e-5f12f19bb643}*SharedItemsImports = 4
+		ksp_plugin\ksp_plugin_interface.vcxitems*{a25a46cd-fc83-4528-9bdd-1df6459e794e}*SharedItemsImports = 9
 	EndGlobalSection
 EndGlobal
