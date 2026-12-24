@@ -15,9 +15,6 @@
     <ClInclude Include="solar_system_factory_body.hpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="optimization_test_functions.cpp" />
-  </ItemGroup>
-  <ItemGroup>
     <ProjectReference Include="..\astronomy\astronomy.1.vcxproj">
       <Project>{72d4086b-af06-4af2-bbc5-a015ef2c30c7}</Project>
     </ProjectReference>

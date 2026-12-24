@@ -17,6 +17,21 @@
     <ProjectReference Include="..\base\base.vcxproj">
       <Project>{b18389a0-bfbc-4561-929d-252399f2a4a4}</Project>
     </ProjectReference>
+    <ProjectReference Include="..\mathematica\mathematica.vcxproj">
+      <Project>{83a31da7-3f62-464d-9f6b-09cce07a865a}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\numerics\numerics.2.vcxproj">
+      <Project>{5ced9be0-ac35-4c51-bc42-56fb5a0d113a}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\quantities\quantities.1.vcxproj">
+      <Project>{d735fced-d081-4c4f-b03d-799009f0fc8c}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\testing_utilities\testing_utilities.1.vcxproj">
+      <Project>{02ca6271-57c8-4c94-a452-ab8c88dabf91}</Project>
+    </ProjectReference>
+    <ProjectReference Include="functions.vcxproj">
+      <Project>{7cca653c-2e8f-4ffd-9e9f-bee590f3efab}</Project>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(SolutionDir)principia.props" />
   <ImportGroup Label="Shared" />
