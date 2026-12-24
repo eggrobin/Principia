@@ -56,11 +56,17 @@
     <ProjectReference Include="..\astronomy\astronomy.1.vcxproj">
       <Project>{72d4086b-af06-4af2-bbc5-a015ef2c30c7}</Project>
     </ProjectReference>
+    <ProjectReference Include="..\astronomy\astronomy.2.vcxproj">
+      <Project>{83d2d2b6-bcc3-45c5-b8e4-52f8c66e5957}</Project>
+    </ProjectReference>
     <ProjectReference Include="..\base\base.vcxproj">
       <Project>{b18389a0-bfbc-4561-929d-252399f2a4a4}</Project>
     </ProjectReference>
     <ProjectReference Include="..\integrators\integrators.vcxproj">
       <Project>{68c90b81-6f60-4733-bb13-cb43e5e05af5}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\journal\journal.vcxproj">
+      <Project>{972e4e09-3b2c-4a23-9338-74d97d589207}</Project>
     </ProjectReference>
     <ProjectReference Include="..\ksp_plugin\ksp_plugin.vcxproj">
       <Project>{a3f94607-2666-408f-af98-0e47d61c98bb}</Project>
@@ -85,6 +91,9 @@
     </ProjectReference>
     <ProjectReference Include="..\testing_utilities\testing_utilities.2.vcxproj">
       <Project>{c0a8ef7d-4048-44d1-8b44-61ee06405dda}</Project>
+    </ProjectReference>
+    <ProjectReference Include="ksp_plugin.2.vcxproj">
+      <Project>{a11b893f-19ce-41e9-a96e-5f12f19bb643}</Project>
     </ProjectReference>
   </ItemGroup>
 </Project>

@@ -30,7 +30,9 @@ export {
 
 template<typename InertialFrame, typename ThisFrame>
 class
-#if PRINCIPIA_COMPILER_MSVC && (_MSC_FULL_VER == 195'336'930)
+#if PRINCIPIA_COMPILER_MSVC && \
+    (_MSC_FULL_VER == 195'336'930 || \
+     _MSC_FULL_VER == 195'337'101)
       __declspec(empty_bases)
 #endif
       MockRigidReferenceFrame
