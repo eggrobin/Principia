@@ -36,7 +36,6 @@
     <ClCompile Include="vessel_containers.cpp" />
     <ClCompile Include="vessel_containers.ixx" />
     <ClCompile Include="vessel_primary_interface.ixx" />
-    <ClInclude Include="interface.hpp" />
     <ClInclude Include="iterators_body.hpp" />
     <ClCompile Include="orbit_analyser.ixx" />
     <ClCompile Include="part_containers.cpp" />
@@ -44,14 +43,6 @@
     <ClCompile Include="pile_up.ixx" />
     <ClCompile Include="flight_plan.ixx" />
     <ClCompile Include="frames.ixx" />
-    <ClInclude Include="interface.generated.h">
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release_LLVM|Win32'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release_LLVM|x64'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
-      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
-    </ClInclude>
     <ClInclude Include="interface_body.hpp" />
     <ClCompile Include="manœuvre.ixx" />
     <ClInclude Include="manœuvre_body.hpp" />

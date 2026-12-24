@@ -26,4 +26,8 @@
     <ClCompile Include="$(MSBuildThisFileDirectory)interface_renderer.cpp" />
     <ClCompile Include="$(MSBuildThisFileDirectory)interface_vessel.cpp" />
   </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="$(MSBuildThisFileDirectory)interface.generated.h" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)interface.hpp" />
+  </ItemGroup>
 </Project>

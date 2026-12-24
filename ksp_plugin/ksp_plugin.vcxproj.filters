@@ -38,9 +38,6 @@
     <ClCompile Include="flight_plan.ixx">
       <Filter>Header Files</Filter>
     </ClCompile>
-    <ClInclude Include="interface.generated.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
     <ClCompile Include="pile_up.ixx">
       <Filter>Header Files</Filter>
     </ClCompile>
@@ -163,10 +160,5 @@
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="ksp_plugin.rc" />
-  </ItemGroup>
-  <ItemGroup>
-    <ClInclude Include="interface.hpp">
-      <Filter>Header Files</Filter>
-    </ClInclude>
   </ItemGroup>
 </Project>
