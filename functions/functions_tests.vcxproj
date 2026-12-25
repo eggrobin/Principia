@@ -20,6 +20,9 @@
     <ProjectReference Include="..\mathematica\mathematica.vcxproj">
       <Project>{83a31da7-3f62-464d-9f6b-09cce07a865a}</Project>
     </ProjectReference>
+    <ProjectReference Include="..\numerics\numerics.1.vcxproj">
+      <Project>{d2f8a61c-4bc4-4924-bd1f-25fe41dafe32}</Project>
+    </ProjectReference>
     <ProjectReference Include="..\numerics\numerics.2.vcxproj">
       <Project>{5ced9be0-ac35-4c51-bc42-56fb5a0d113a}</Project>
     </ProjectReference>
