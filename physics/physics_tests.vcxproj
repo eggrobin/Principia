@@ -71,5 +71,8 @@
     <ProjectReference Include="physics.2.vcxproj">
       <Project>{f5e9bf4f-dcfd-4a07-9f8f-6b25f268675e}</Project>
     </ProjectReference>
+    <ProjectReference Include="physics_mocks.vcxproj">
+      <Project>{0650d9f4-0975-4942-9ab8-6a1fff51135d}</Project>
+    </ProjectReference>
   </ItemGroup>
 </Project>
